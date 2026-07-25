@@ -19,4 +19,10 @@
 - Matched Tastyroad's search, facet rail, mobile facets, cards, and dark-mode tokens.
 - Verified `pnpm run lint` and `pnpm run build`.
 - Browser-checked desktop and mobile layouts, active filters, and search behavior.
-- Vercel project creation, production data, and `stay.indegser.com` DNS remain future work.
+- Created and pushed the public GitHub repository at `indegser/stay`.
+- Created the Vercel project `jaekwon-hans-projects/stay` and connected it to GitHub.
+- Deployed the production app and attached `stay.indegser.com`.
+- Verified the custom domain over HTTPS. Vercel reports the existing A-record
+  configuration as valid, with a non-blocking recommendation to use its
+  project-specific CNAME.
+- Production data remains future work; the current catalog uses presentation fixtures.
